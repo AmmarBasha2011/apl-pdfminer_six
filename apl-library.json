@@ -1,0 +1,20 @@
+{
+  "name": "pdfminer_six",
+  "package": "pdfminer.six",
+  "version": "1.0.0",
+  "title": "مكتبة pdfminer_six — استخراج نصوص PDF للغة APL",
+  "description": "استخراج نصوص PDF. كلمات عربية للغة APL تلف حزمة pdfminer.",
+  "entry": "pdfminer_six_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pdfminer.six"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pdfminer_six"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pdfminer_six"
+}
