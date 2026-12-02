@@ -24,7 +24,7 @@ pip install pdfminer.six
 
 ## الكلمات اللي بتضيفها
 
-**577 عنصراً عربياً** (الدوال: 554، الثوابت: 23).
+**574 عنصراً عربياً** (الدوال: 551، الثوابت: 23).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -305,10 +305,7 @@ pip install pdfminer.six
 | `بي_دي_ماينر_بدفينتيرب_PDF_نص_حالة_ريسيت` | `pdfminer.pdfinterp.PDFTextState.reset` | دالة |
 | `بي_دي_ماينر_بدفينتيرب_PDF_ينتيربريتير_خطأ` | `pdfminer.pdfinterp.PDFInterpreterError` | دالة |
 | `بي_دي_ماينر_بسبارسير_PS_أساس_بارسير` | `pdfminer.psparser.PSBaseParser` | دالة |
-| `بي_دي_ماينر_بسبارسير_PS_أساس_بارسير_أغلق` | `pdfminer.psparser.PSBaseParser.close` | دالة |
 | `بي_دي_ماينر_بسبارسير_PS_أساس_بارسير_ابحث` | `pdfminer.psparser.PSBaseParser.seek` | دالة |
-| `بي_دي_ماينر_بسبارسير_PS_أساس_بارسير_بول` | `pdfminer.psparser.PSBaseParser.poll` | دالة |
-| `بي_دي_ماينر_بسبارسير_PS_أساس_بارسير_تيل` | `pdfminer.psparser.PSBaseParser.tell` | دالة |
 | `بي_دي_ماينر_بسبارسير_PS_أساس_بارسير_ريفريدلينيس` | `pdfminer.psparser.PSBaseParser.revreadlines` | دالة |
 | `بي_دي_ماينر_بسبارسير_PS_أساس_بارسير_فلوش` | `pdfminer.psparser.PSBaseParser.flush` | دالة |
 | `بي_دي_ماينر_بسبارسير_PS_أساس_بارسير_فيلبوف` | `pdfminer.psparser.PSBaseParser.fillbuf` | دالة |
